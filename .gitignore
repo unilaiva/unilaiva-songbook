@@ -27,6 +27,8 @@ deploy
 # result directory (also symlink)
 result/
 result
+.ulsbs-run.lock
+.ulsbs-container.lock
 
 # unilaiva VM's shared deploy directory (also symlink)
 deploy_from_vm/
