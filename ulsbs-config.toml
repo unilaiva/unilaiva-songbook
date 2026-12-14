@@ -2,6 +2,8 @@
 ### Configuration file for Unilaiva songbooks ###
 #################################################
 
+# See ulsbs/ulsbs-config-example.toml for documentation.
+
 
 # --- COMMON OPTIONS FOR ALL PROFILES (can be overridden) ---
 
@@ -9,12 +11,10 @@
 # Profiles or --variants can select a subset without implicitly adding default.
 variants = "all"
 
-
 # Enable interactive multikey editions, including LilyPond scores, without
 # scaling alternate keys' chordnames down (they will overflow).
 multikey-books = true
 multikey-lilypond-scores = true
-multikey-min-chordname-scale = 1
 
 # The website needs the matching PDF, metadata, and (where supported) multikey package.
 require-multikey-for-pdf-deploy = true
@@ -52,7 +52,6 @@ modified-cover-png = [
 
 
 # --- PROFILES (settings merged with common options) ---
-
 
 # default profile compiles all documents in the project's root
 [profiles.default]
