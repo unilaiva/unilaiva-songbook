@@ -1314,14 +1314,14 @@
     In |^hora ^mortis, mortis |^nostrae, ^ in |^hora ^mortis no|^strae. ^
     |^A{ } ^-ve Ma|^ri ^-|^a! ^{ }{ } |{ }{ } ^{} |^{} ^{} |^{ }{ } ^{} \e
   \endverse
-  % Decide before reading diagrams so \gtab can set its accidental catcodes.
+  % Decide before reading diagrams so \gchordbox can set its accidental catcodes.
   \ulIfVariant{default}{\def\guitarhelp{1}}{\def\guitarhelp{0}}
   \ifnum\guitarhelp=1 \ifulShowChords
     % Only the default variant is intended for guitar.
     % If song uses \transpose, must add inverted transpose here, and change
     % the gtabs to transposed versions.
     \hfill%
-    \gtab{Am6}{X02212:002314} \gtab{A\symdim7}{X01212:001324}%
+    \gchordbox{Am6}{X02212:002314} \gchordbox{A\symdim7}{X01212:001324}%
   \fi\fi
   \brk
   \textnotefornext{suomeksi:}

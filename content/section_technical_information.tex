@@ -51,7 +51,7 @@
 \endgroup
 \vfill
 
-% Decide before reading diagrams so \gtab can set its accidental catcodes.
+% Decide before reading diagrams so \gchordbox can set its accidental catcodes.
 \ulIfVariant{default}{\def\guitarappendix{1}}{\def\guitarappendix{0}}
 \ifnum\guitarappendix=1
 \ifulShowChords % only the default variant is intended for guitar
@@ -61,35 +61,35 @@
   }{%
     \section{Chords for Guitar}
   }
-  \begin{ulChordDiagramGrid}
-  \gtab{A}{X02220:001230} \gtab{Am}{X02210:002310} \gtab{A7}{X02020:002030}%
-      \gtab{Am7}{X02010:002010} \gtab{A6}{X02222:001111} \gtab{Am6}{X02212:002314}
-      \gtab{Amadd9-}{X02310:002310} \gtab{A\symdim7}{X01212:001324} \gtab{Asus2}{X02200:002300}%
-      \gtab{Asus4}{X02230:002340} \gtab{A7sus4}{X02233:001234}\\
-  \gtab{B&}{X13331:013331} \gtab{B&7}{X13131:013141} \gtab{B&maj7}{X1323X:013240} \\
-  \gtab{B}{X24442:013331} \gtab{Bm}{X24432:013421} \gtab{B7}{X21202:021304}%
-      \gtab{Bm7}{X24232:013121} \gtab{B\symdim7}{X20101:030102} \gtab{Bm7&5}{X2323X:013240}%
-      \gtab{Bm11/D}{XX0200:000100} \\
-  \gtab{C}{X32010:032010} \gtab{Cm}{X35543:013421} \gtab{C7}{X32310:032410}%
-     \gtab{Cmaj7}{X32000:032000} \gtab{Cadd9}{X3203X:032040} \gtab{C6}{X32210:043210}%
-     \gtab{Cm6}{X35045:013024}\\
-  \gtab{C#}{X46664:013331} \gtab{C#\symdim7}{XX2323:001324} \gtab{C#m7&5}{022020:023040} \\
-  \gtab{D}{XX0232:000132} \gtab{Dm}{XX0231:000231} \gtab{Dm/F}{XX3231:003241}%
-      \gtab{D7}{XX0212:000213} \gtab{D7sus4}{XX0213:000214} \gtab{Dm7}{XX0211:000211}%
-      \gtab{Dmaj7}{XX0222:000111} \gtab{D6}{XX0202:000102} \gtab{Dm6}{XX0201:000201}%
-      \gtab{D\symdim7}{XX0101:000102} \\
-  \gtab{E&}{X65343:043121} \gtab{E&maj7}{XX1333:001333} \\
-  \gtab{E}{022100:023100} \gtab{Em}{022000:023000} \gtab{E7}{022130:023140}%
-      \gtab{Em7}{022030:023040} \gtab{E\symdim7}{XX2323:001324}{} \gtab{Em7&5}{XX2333:001222} \\
-  \gtab{F}{133211:134211} \gtab{Fmaj7}{XX3210:003210} \gtab{Fmaj7&5}{102200:102300}%
-      \gtab{F6}{100211:200311} \\
-  \gtab{F#}{244322:134211} \gtab{F#m}{244222:134111} \gtab{F#7}{XX4320:003210}%
-      \gtab{F#m7}{242222:131111} \gtab{F#\symdim7}{XX1212:001324} \gtab{F#m7&5}{XX2212:002314}
-      \gtab{F#m11/A}{X02102:002103}\\
-  \gtab{G}{320033:210034} \gtab{Gm}{355333:134111} \gtab{G7}{320001:320001}%
-      \gtab{Gm7}{353333:131111} \gtab{Gmaj7}{320002:320001} \gtab{Gadd9}{XX5435:003214}%
-      \gtab{G7sus4}{330011:340011} \gtab{G6}{XX5430:003210} \gtab{Gm6}{312030:312040} \\
-  \gtab{A&7}{464544:131222} \\
-  \end{ulChordDiagramGrid}
+  \begin{ulChordBoxGrid}
+  \gchordbox{A}{X02220:001230} \gchordbox{Am}{X02210:002310} \gchordbox{A7}{X02020:002030}%
+      \gchordbox{Am7}{X02010:002010} \gchordbox{A6}{X02222:001111} \gchordbox{Am6}{X02212:002314}
+      \gchordbox{Amadd9-}{X02310:002310} \gchordbox{A\symdim7}{X01212:001324} \gchordbox{Asus2}{X02200:002300}%
+      \gchordbox{Asus4}{X02230:002340} \gchordbox{A7sus4}{X02233:001234}\\
+  \gchordbox{B&}{X13331:013331} \gchordbox{B&7}{X13131:013141} \gchordbox{B&maj7}{X1323X:013240} \\
+  \gchordbox{B}{X24442:013331} \gchordbox{Bm}{X24432:013421} \gchordbox{B7}{X21202:021304}%
+      \gchordbox{Bm7}{X24232:013121} \gchordbox{B\symdim7}{X20101:030102} \gchordbox{Bm7&5}{X2323X:013240}%
+      \gchordbox{Bm11/D}{XX0200:000100} \\
+  \gchordbox{C}{X32010:032010} \gchordbox{Cm}{X35543:013421} \gchordbox{C7}{X32310:032410}%
+     \gchordbox{Cmaj7}{X32000:032000} \gchordbox{Cadd9}{X3203X:032040} \gchordbox{C6}{X32210:043210}%
+     \gchordbox{Cm6}{X35045:013024}\\
+  \gchordbox{C#}{X46664:013331} \gchordbox{C#\symdim7}{XX2323:001324} \gchordbox{C#m7&5}{022020:023040} \\
+  \gchordbox{D}{XX0232:000132} \gchordbox{Dm}{XX0231:000231} \gchordbox{Dm/F}{XX3231:003241}%
+      \gchordbox{D7}{XX0212:000213} \gchordbox{D7sus4}{XX0213:000214} \gchordbox{Dm7}{XX0211:000211}%
+      \gchordbox{Dmaj7}{XX0222:000111} \gchordbox{D6}{XX0202:000102} \gchordbox{Dm6}{XX0201:000201}%
+      \gchordbox{D\symdim7}{XX0101:000102} \\
+  \gchordbox{E&}{X65343:043121} \gchordbox{E&maj7}{XX1333:001333} \\
+  \gchordbox{E}{022100:023100} \gchordbox{Em}{022000:023000} \gchordbox{E7}{022130:023140}%
+      \gchordbox{Em7}{022030:023040} \gchordbox{E\symdim7}{XX2323:001324}{} \gchordbox{Em7&5}{XX2333:001222} \\
+  \gchordbox{F}{133211:134211} \gchordbox{Fmaj7}{XX3210:003210} \gchordbox{Fmaj7&5}{102200:102300}%
+      \gchordbox{F6}{100211:200311} \\
+  \gchordbox{F#}{244322:134211} \gchordbox{F#m}{244222:134111} \gchordbox{F#7}{XX4320:003210}%
+      \gchordbox{F#m7}{242222:131111} \gchordbox{F#\symdim7}{XX1212:001324} \gchordbox{F#m7&5}{XX2212:002314}
+      \gchordbox{F#m11/A}{X02102:002103}\\
+  \gchordbox{G}{320033:210034} \gchordbox{Gm}{355333:134111} \gchordbox{G7}{320001:320001}%
+      \gchordbox{Gm7}{353333:131111} \gchordbox{Gmaj7}{320002:320001} \gchordbox{Gadd9}{XX5435:003214}%
+      \gchordbox{G7sus4}{330011:340011} \gchordbox{G6}{XX5430:003210} \gchordbox{Gm6}{312030:312040} \\
+  \gchordbox{A&7}{464544:131222} \\
+  \end{ulChordBoxGrid}
   \imagecc[2]{mandala-illusion_transparent_bg_1280px.png}
 \fi\fi

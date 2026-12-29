@@ -2439,14 +2439,14 @@
     \noteson
     \[<G#>]Is |\[<F>E]just \[<E>]to \[<B>]love |\[<B&>Gm7]and \[<G>]be \[<F>]loved \[<C#>A7]in \[<E>]re|\[<D>Dm]turn'' | \e \altchords{|C# |Em7 F#7 | Bm | \e}
   \endverse
-  % Decide before reading diagrams so \gtab can set its accidental catcodes.
+  % Decide before reading diagrams so \gchordbox can set its accidental catcodes.
   \ulIfVariant{default}{\def\guitarhelp{1}}{\def\guitarhelp{0}}
   \ifnum\guitarhelp=1 \ifulShowChords
     % Only the default variant is intended for guitar.
     % If song uses \transpose, must add inverted transpose here, and change
     % the gtabs to transposed versions.
     \vfill\hfill%
-    \gtab{D\symdim7}{XX0101:000102} \gtab{Em7&5}{XX2333:001222}
+    \gchordbox{D\symdim7}{XX0101:000102} \gchordbox{Em7&5}{XX2333:001222}
     \vfill
   \fi\fi
   \begin{lilywrap}\begin{lilypond}[]

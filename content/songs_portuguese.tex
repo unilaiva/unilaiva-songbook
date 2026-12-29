@@ -5288,7 +5288,7 @@
       \[<A>]O \[<* A&>]meu \[<A>]con\[<!E @-.11ex>]s|\[D7]e\[<* D>]{lho\jw é} \[<C>]pra \[<A>]te |\[<D>G7]ver \[<*>{}] \[<E>]fe\[<!C @-.34ex>]l|\[C]iz \up{2}(\[<*>{}]{} | \e)\altchords{|D7 |G7 |C \ac{2}{| \e}}
     \endrep
   \endverse
-  % Decide before reading diagrams so \gtab can set its accidental catcodes.
+  % Decide before reading diagrams so \gchordbox can set its accidental catcodes.
   \ulIfVariant{default}{\def\guitarhelp{1}}{\def\guitarhelp{0}}
   \ifnum\guitarhelp=1 \ifulShowChords
     % Only the default variant is intended for guitar.
@@ -5296,8 +5296,8 @@
     % the gtabs to transposed versions.
     \transpose{3}% Inverted transpose here
     \vfill\hfill%
-    % \gtab{C6}{X32210:043210} \gtab{F6}{100211:200311} \gtab{B&7}{X13131:013141} \gtab{A&7}{464544:131222}% This line is for key C
-    \gtab{A6}{X02222:001111} \gtab{D6}{XX0202:000102}% this line for transposed key A
+    % \gchordbox{C6}{X32210:043210} \gchordbox{F6}{100211:200311} \gchordbox{B&7}{X13131:013141} \gchordbox{A&7}{464544:131222}% This line is for key C
+    \gchordbox{A6}{X02222:001111} \gchordbox{D6}{XX0202:000102}% this line for transposed key A
   \fi\fi
   \ulLocalShow{scores}{false}% to save space
   \begin{lilywrap}\begin{lilypond}[]
